@@ -1,0 +1,6 @@
+# Optional ML acceleration dependencies.
+# LifePulse-AI runs 100% out-of-the-box with ZERO external packages installed
+# (using its built-in Pure-Python CART Decision Tree fallback).
+# Installing these optional packages enables the scikit-learn CART backend:
+numpy>=1.24.0
+scikit-learn>=1.3.0
